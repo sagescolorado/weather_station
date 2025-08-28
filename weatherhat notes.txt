@@ -1,0 +1,21 @@
+Stable version
+git clone https://github.com/pimoroni/weatherhat-python
+cd weatherhat-python
+./install.sh
+
+
+
+
+Running unstable version
+git clone https://github.com/pimoroni/weatherhat-python
+cd weatherhat-python
+./install.sh --unstable
+
+source ~/.virtualenvs/pimoroni/bin/activate
+
+sudo apt install libatlas-base-dev
+
+
+Had to run this before anything worked!!!
+sudo apt-get install libopenblas-dev
+
